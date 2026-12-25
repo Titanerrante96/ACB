@@ -28,6 +28,15 @@ const ETIQUETA_DIFICULTAD: Record<EjercicioPublico['dificultad'], string> = {
   avanzado: 'Avanzado',
 };
 
+function shuffleArray<T>(items: T[]): T[] {
+  const copia = [...items];
+  for (let i = copia.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copia[i], copia[j]] = [copia[j], copia[i]];
+  }
+  return copia;
+}
+
 export function ExerciseCard({
   ejercicio,
   indexLabel,
@@ -50,17 +59,12 @@ export function ExerciseCard({
   const [cargandoSolucion, setCargandoSolucion] = useState(false);
 
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
-  const [alternativasMezcladas, setAlternativasMezcladas] = useState(
-    ejercicio.alternativas,
+  const [alternativasMezcladas, setAlternativasMezcladas] = useState(() =>
+    shuffleArray(ejercicio.alternativas),
   );
 
   useEffect(() => {
-    const copia = [...ejercicio.alternativas];
-    for (let i = copia.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [copia[i], copia[j]] = [copia[j], copia[i]];
-    }
-    setAlternativasMezcladas(copia);
+    setAlternativasMezcladas(shuffleArray(ejercicio.alternativas));
     setSelectedId(null);
     setResultadosPorAlt({});
     setUltimoResultado(null);
@@ -69,7 +73,8 @@ export function ExerciseCard({
     setPistaVisible(false);
     setSolucion(null);
     setErrorMsg(null);
-  }, [ejercicio.ejercicio_version_id, ejercicio.alternativas]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ejercicio.ejercicio_version_id]);
 
   const resuelto = ultimoResultado?.es_correcta === true;
 
@@ -271,7 +276,10 @@ export function ExerciseCard({
       )}
 
       {/* Acción principal: comprobar */}
-      <div className="flex flex-col sm:flex-row gap-2.5 pt-3">
+      <div
+        className="flex flex-col sm:flex-row gap-2.5 mt-6 pt-5 border-t"
+        style={{ borderColor: 'var(--color-border)' }}
+      >
         <button
           type="button"
           onClick={handleComprobar}
