@@ -1,0 +1,346 @@
+{
+  "schema_version": 2,
+  "asignaturas": [
+    {
+      "id": "asig_algebra",
+      "nombre": "Álgebra",
+      "orden": 2,
+      "activa": true
+    }
+  ],
+  "temas": [
+    {
+      "id": "tema_alg_exponentes",
+      "asignatura_id": "asig_algebra",
+      "nombre": "Leyes de exponentes",
+      "orden": 1,
+      "activo": true
+    },
+    {
+      "id": "tema_alg_prod_notables",
+      "asignatura_id": "asig_algebra",
+      "nombre": "Productos notables",
+      "orden": 2,
+      "activo": true
+    },
+    {
+      "id": "tema_alg_factorizacion",
+      "asignatura_id": "asig_algebra",
+      "nombre": "Factorización",
+      "orden": 3,
+      "activo": true
+    },
+    {
+      "id": "tema_alg_ec_lineales",
+      "asignatura_id": "asig_algebra",
+      "nombre": "Ecuaciones lineales",
+      "orden": 4,
+      "activo": true
+    },
+    {
+      "id": "tema_alg_ec_cuadraticas",
+      "asignatura_id": "asig_algebra",
+      "nombre": "Ecuaciones cuadráticas",
+      "orden": 5,
+      "activo": true
+    }
+  ],
+  "subtemas": [
+    {
+      "id": "sub_alg_exp_potencias",
+      "tema_id": "tema_alg_exponentes",
+      "nombre": "Simplificación con potencias y cocientes",
+      "orden": 1,
+      "activo": true
+    },
+    {
+      "id": "sub_alg_prod_binomio_cuadrado",
+      "tema_id": "tema_alg_prod_notables",
+      "nombre": "Binomio al cuadrado",
+      "orden": 1,
+      "activo": true
+    },
+    {
+      "id": "sub_alg_fact_trinomio",
+      "tema_id": "tema_alg_factorizacion",
+      "nombre": "Trinomio de la forma x² + bx + c",
+      "orden": 1,
+      "activo": true
+    },
+    {
+      "id": "sub_alg_ec_lin_una_var",
+      "tema_id": "tema_alg_ec_lineales",
+      "nombre": "Ecuaciones lineales de una incógnita",
+      "orden": 1,
+      "activo": true
+    },
+    {
+      "id": "sub_alg_ec_cuad_factorizacion",
+      "tema_id": "tema_alg_ec_cuadraticas",
+      "nombre": "Resolución por factorización",
+      "orden": 1,
+      "activo": true
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "ej_alg_0001",
+      "subtema_id": "sub_alg_exp_potencias",
+      "activo": true
+    },
+    {
+      "id": "ej_alg_0002",
+      "subtema_id": "sub_alg_prod_binomio_cuadrado",
+      "activo": true
+    },
+    {
+      "id": "ej_alg_0003",
+      "subtema_id": "sub_alg_fact_trinomio",
+      "activo": true
+    },
+    {
+      "id": "ej_alg_0004",
+      "subtema_id": "sub_alg_ec_lin_una_var",
+      "activo": true
+    },
+    {
+      "id": "ej_alg_0005",
+      "subtema_id": "sub_alg_ec_cuad_factorizacion",
+      "activo": true
+    }
+  ],
+  "ejercicio_versiones": [
+    {
+      "id": "ej_alg_0001_v1",
+      "ejercicio_id": "ej_alg_0001",
+      "version": 1,
+      "enunciado_markdown": "Simplifica la expresión $\\dfrac{(2x^3 y^{-2})^2}{4x^2 y}$, suponiendo $x \\neq 0$ y $y \\neq 0$.",
+      "pista_markdown": "Primero aplica la potencia de un producto y de una potencia en el numerador: $(a^m)^n = a^{m \\cdot n}$. Después divide coeficientes y resta los exponentes de las mismas bases.",
+      "solucion_markdown": "1. Elevamos cada factor del numerador al cuadrado:\n\n$$(2x^3 y^{-2})^2 = 2^2 x^{3 \\cdot 2} y^{-2 \\cdot 2} = 4x^6 y^{-4}$$\n\n2. Dividimos entre el denominador:\n\n$$\\frac{4x^6 y^{-4}}{4x^2 y^1} = \\frac{4}{4} \\cdot x^{6-2} \\cdot y^{-4-1} = x^4 y^{-5}$$\n\n3. Escribimos con exponente positivo:\n\n$$\\frac{x^4}{y^5}$$",
+      "dificultad": "basico",
+      "estado": "borrador"
+    },
+    {
+      "id": "ej_alg_0002_v1",
+      "ejercicio_id": "ej_alg_0002",
+      "version": 1,
+      "enunciado_markdown": "Desarrolla el producto notable $(3x - 2)^2$.",
+      "pista_markdown": "Recuerda la identidad del binomio al cuadrado: $(a - b)^2 = a^2 - 2ab + b^2$, identificando $a = 3x$ y $b = 2$.",
+      "solucion_markdown": "1. Identificamos $a = 3x$ y $b = 2$ en $(a - b)^2 = a^2 - 2ab + b^2$.\n\n2. Calculamos cada término:\n- $a^2 = (3x)^2 = 9x^2$\n- $-2ab = -2(3x)(2) = -12x$\n- $b^2 = 2^2 = 4$\n\n3. Reunimos el resultado:\n\n$$9x^2 - 12x + 4$$",
+      "dificultad": "basico",
+      "estado": "borrador"
+    },
+    {
+      "id": "ej_alg_0003_v1",
+      "ejercicio_id": "ej_alg_0003",
+      "version": 1,
+      "enunciado_markdown": "Factoriza completamente el trinomio $x^2 - 5x - 14$.",
+      "pista_markdown": "Busca dos números $p$ y $q$ tales que su producto sea $p \\cdot q = -14$ y su suma sea $p + q = -5$.",
+      "solucion_markdown": "1. Necesitamos dos números que multiplicados den $-14$ y sumados den $-5$.\n\n2. Como el producto es negativo, deben tener signos opuestos. Como la suma es negativa, el de mayor valor absoluto es negativo.\n\n3. Probamos los pares de factores de $-14$: $-7$ y $2$ cumplen $(-7)(2) = -14$ y $-7 + 2 = -5$.\n\n4. Escribimos la factorización:\n\n$$(x - 7)(x + 2)$$",
+      "dificultad": "basico",
+      "estado": "borrador"
+    },
+    {
+      "id": "ej_alg_0004_v1",
+      "ejercicio_id": "ej_alg_0004",
+      "version": 1,
+      "enunciado_markdown": "Resuelve la ecuación lineal $3(x - 2) + 4 = 2x + 7$.",
+      "pista_markdown": "Aplica primero la propiedad distributiva para quitar el paréntesis, agrupa términos semejantes en cada lado y después despeja $x$.",
+      "solucion_markdown": "1. Distribuimos el $3$:\n\n$$3x - 6 + 4 = 2x + 7$$\n\n2. Simplificamos el lado izquierdo:\n\n$$3x - 2 = 2x + 7$$\n\n3. Restamos $2x$ y sumamos $2$ en ambos lados:\n\n$$3x - 2x = 7 + 2 \\implies x = 9$$\n\n4. Verificación: $3(9 - 2) + 4 = 21 + 4 = 25$ y $2(9) + 7 = 25$.",
+      "dificultad": "basico",
+      "estado": "borrador"
+    },
+    {
+      "id": "ej_alg_0005_v1",
+      "ejercicio_id": "ej_alg_0005",
+      "version": 1,
+      "enunciado_markdown": "Encuentra las soluciones de la ecuación cuadrática $x^2 - 4x - 12 = 0$.",
+      "pista_markdown": "Factoriza el trinomio buscando dos números cuyo producto sea $-12$ y cuya suma sea $-4$. Luego iguala cada factor a cero y despeja $x$.",
+      "solucion_markdown": "1. Buscamos dos números que multiplicados den $-12$ y sumados den $-4$: son $-6$ y $2$.\n\n2. Factorizamos la ecuación:\n\n$$(x - 6)(x + 2) = 0$$\n\n3. Aplicamos la propiedad del producto cero:\n- $x - 6 = 0 \\implies x = 6$\n- $x + 2 = 0 \\implies x = -2$\n\n4. Verificación: $6^2 - 4(6) - 12 = 0$ y $(-2)^2 - 4(-2) - 12 = 0$.",
+      "dificultad": "intermedio",
+      "estado": "borrador"
+    }
+  ],
+  "alternativas": [
+    {
+      "id": "alt_alg_0001_v1_01",
+      "ejercicio_version_id": "ej_alg_0001_v1",
+      "texto_latex": "$\\dfrac{x^4}{y^5}$",
+      "es_correcta": true,
+      "retroalimentacion": "Correcto. Elevaste correctamente el numerador a $4x^6 y^{-4}$ y restaste los exponentes al dividir entre $4x^2 y$.",
+      "error_conceptual_tag": null,
+      "orden": 1
+    },
+    {
+      "id": "alt_alg_0001_v1_02",
+      "ejercicio_version_id": "ej_alg_0001_v1",
+      "texto_latex": "$\\dfrac{x^4}{y^3}$",
+      "es_correcta": false,
+      "retroalimentacion": "Revisa la división de potencias de $y$: es $y^{-4 - 1} = y^{-5}$, no $y^{-4 + 1} = y^{-3}$.",
+      "error_conceptual_tag": "error_signo_exponentes",
+      "orden": 2
+    },
+    {
+      "id": "alt_alg_0001_v1_03",
+      "ejercicio_version_id": "ej_alg_0001_v1",
+      "texto_latex": "$\\dfrac{x^3}{2y^5}$",
+      "es_correcta": false,
+      "retroalimentacion": "El coeficiente $2$ también está dentro del paréntesis y se eleva al cuadrado ($2^2 = 4$). Además, en $(x^3)^2$ los exponentes se multiplican, no se suman.",
+      "error_conceptual_tag": "no_eleva_coeficiente",
+      "orden": 3
+    },
+    {
+      "id": "alt_alg_0001_v1_04",
+      "ejercicio_version_id": "ej_alg_0001_v1",
+      "texto_latex": "$\\dfrac{x^3}{y^5}$",
+      "es_correcta": false,
+      "retroalimentacion": "Al elevar una potencia a otra potencia los exponentes se multiplican: $(x^3)^2 = x^6$, no $x^{3+2} = x^5$.",
+      "error_conceptual_tag": "suma_en_potencia_de_potencia",
+      "orden": 4
+    },
+    {
+      "id": "alt_alg_0002_v1_01",
+      "ejercicio_version_id": "ej_alg_0002_v1",
+      "texto_latex": "$9x^2 - 4$",
+      "es_correcta": false,
+      "retroalimentacion": "El cuadrado no se distribuye sobre una resta. Falta el término del doble producto: $-2(3x)(2) = -12x$, y $(-2)^2 = +4$.",
+      "error_conceptual_tag": "distribuye_exponente_en_suma",
+      "orden": 1
+    },
+    {
+      "id": "alt_alg_0002_v1_02",
+      "ejercicio_version_id": "ej_alg_0002_v1",
+      "texto_latex": "$9x^2 - 12x + 4$",
+      "es_correcta": true,
+      "retroalimentacion": "Correcto. Aplicaste bien $(a - b)^2 = a^2 - 2ab + b^2$ con todos los signos y coeficientes.",
+      "error_conceptual_tag": null,
+      "orden": 2
+    },
+    {
+      "id": "alt_alg_0002_v1_03",
+      "ejercicio_version_id": "ej_alg_0002_v1",
+      "texto_latex": "$9x^2 - 6x + 4$",
+      "es_correcta": false,
+      "retroalimentacion": "Calculaste $-ab = -6x$ en el término central, pero el binomio al cuadrado lleva el doble producto $-2ab = -12x$.",
+      "error_conceptual_tag": "omite_doble_producto",
+      "orden": 3
+    },
+    {
+      "id": "alt_alg_0002_v1_04",
+      "ejercicio_version_id": "ej_alg_0002_v1",
+      "texto_latex": "$9x^2 - 12x - 4$",
+      "es_correcta": false,
+      "retroalimentacion": "Revisa el último término: $(-2)^2 = (-2)(-2) = +4$, siempre positivo.",
+      "error_conceptual_tag": "signo_cuadrado_negativo",
+      "orden": 4
+    },
+    {
+      "id": "alt_alg_0003_v1_01",
+      "ejercicio_version_id": "ej_alg_0003_v1",
+      "texto_latex": "$(x + 7)(x - 2)$",
+      "es_correcta": false,
+      "retroalimentacion": "Los signos están invertidos: al desarrollar $(x + 7)(x - 2)$ obtienes $x^2 + 5x - 14$, no $-5x$.",
+      "error_conceptual_tag": "signos_invertidos_factores",
+      "orden": 1
+    },
+    {
+      "id": "alt_alg_0003_v1_02",
+      "ejercicio_version_id": "ej_alg_0003_v1",
+      "texto_latex": "$(x - 7)(x - 2)$",
+      "es_correcta": false,
+      "retroalimentacion": "Al multiplicar $(-7)(-2)$ obtienes $+14$, pero el término independiente del trinomio es $-14$.",
+      "error_conceptual_tag": "ignora_signo_termino_independiente",
+      "orden": 2
+    },
+    {
+      "id": "alt_alg_0003_v1_03",
+      "ejercicio_version_id": "ej_alg_0003_v1",
+      "texto_latex": "$(x - 7)(x + 2)$",
+      "es_correcta": true,
+      "retroalimentacion": "Correcto. Porque $(-7)(2) = -14$ y $-7 + 2 = -5$.",
+      "error_conceptual_tag": null,
+      "orden": 3
+    },
+    {
+      "id": "alt_alg_0003_v1_04",
+      "ejercicio_version_id": "ej_alg_0003_v1",
+      "texto_latex": "$(x - 14)(x + 1)$",
+      "es_correcta": false,
+      "retroalimentacion": "El producto $(-14)(1) = -14$ es correcto, pero la suma $-14 + 1 = -13$ no coincide con $-5$.",
+      "error_conceptual_tag": "factores_no_suman_coeficiente_lineal",
+      "orden": 4
+    },
+    {
+      "id": "alt_alg_0004_v1_01",
+      "ejercicio_version_id": "ej_alg_0004_v1",
+      "texto_latex": "$x = 5$",
+      "es_correcta": false,
+      "retroalimentacion": "Parece que no multiplicaste el $3$ por el $-2$ dentro del paréntesis ($3x - 2 + 4 = 2x + 7$ da $x = 5$). Recuerda: $3(x - 2) = 3x - 6$.",
+      "error_conceptual_tag": "no_distribuye_parentesis",
+      "orden": 1
+    },
+    {
+      "id": "alt_alg_0004_v1_02",
+      "ejercicio_version_id": "ej_alg_0004_v1",
+      "texto_latex": "$x = 9$",
+      "es_correcta": true,
+      "retroalimentacion": "Correcto. Al sustituir $x = 9$, ambos lados de la ecuación dan $25$.",
+      "error_conceptual_tag": null,
+      "orden": 2
+    },
+    {
+      "id": "alt_alg_0004_v1_03",
+      "ejercicio_version_id": "ej_alg_0004_v1",
+      "texto_latex": "$x = 13$",
+      "es_correcta": false,
+      "retroalimentacion": "Este resultado sale si omites el término $+4$ del lado izquierdo ($3x - 6 = 2x + 7$). Verifica que incluiste todos los términos.",
+      "error_conceptual_tag": "omite_termino_constante",
+      "orden": 3
+    },
+    {
+      "id": "alt_alg_0004_v1_04",
+      "ejercicio_version_id": "ej_alg_0004_v1",
+      "texto_latex": "$x = -3$",
+      "es_correcta": false,
+      "retroalimentacion": "Revisa el signo al distribuir: $3(-2) = -6$, no $+6$. Con $+6$ queda $3x + 10 = 2x + 7$ y se obtiene $x = -3$.",
+      "error_conceptual_tag": "error_signo_distributiva",
+      "orden": 4
+    },
+    {
+      "id": "alt_alg_0005_v1_01",
+      "ejercicio_version_id": "ej_alg_0005_v1",
+      "texto_latex": "$x = -6$ o $x = 2$",
+      "es_correcta": false,
+      "retroalimentacion": "Tomaste los números de los factores $(x - 6)(x + 2) = 0$ sin cambiarles el signo al despejar $x$.",
+      "error_conceptual_tag": "no_invierte_signo_al_despejar",
+      "orden": 1
+    },
+    {
+      "id": "alt_alg_0005_v1_02",
+      "ejercicio_version_id": "ej_alg_0005_v1",
+      "texto_latex": "$x = 6$ o $x = 2$",
+      "es_correcta": false,
+      "retroalimentacion": "Verifica la segunda raíz: de $x + 2 = 0$ se despeja $x = -2$, no $x = 2$.",
+      "error_conceptual_tag": "signo_incorrecto_segunda_raiz",
+      "orden": 2
+    },
+    {
+      "id": "alt_alg_0005_v1_03",
+      "ejercicio_version_id": "ej_alg_0005_v1",
+      "texto_latex": "$x = 4$ o $x = -3$",
+      "es_correcta": false,
+      "retroalimentacion": "Aunque $(-4)(3) = -12$, la suma $-4 + 3 = -1$ no da el coeficiente $-4$ del término lineal.",
+      "error_conceptual_tag": "factores_no_suman_coeficiente_lineal",
+      "orden": 3
+    },
+    {
+      "id": "alt_alg_0005_v1_04",
+      "ejercicio_version_id": "ej_alg_0005_v1",
+      "texto_latex": "$x = 6$ o $x = -2$",
+      "es_correcta": true,
+      "retroalimentacion": "Correcto. Ambos valores hacen que $x^2 - 4x - 12 = 0$.",
+      "error_conceptual_tag": null,
+      "orden": 4
+    }
+  ]
+}
